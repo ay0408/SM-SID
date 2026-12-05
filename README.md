@@ -2,7 +2,7 @@
 
 We advanced the staircase mechanism using [the smooth indistinguishable framework](https://github.com/ay0408/SID) to enable the addition of dataset-specific noise. Furthermore, we proposed improved smooth indistinguishable distributions with plateaus. Note that in this study, we considered the general case of numeric queries where the output is $d$-dimensional.
 
-This page provides the results showing that the proposed mechanisms provide smaller (expected) noise amount than existing smooth indistinguishable distributions, especially when using smooth sensitivity.
+This page provides the results showing that the proposed mechanisms provide smaller (expected) noise amount than those with existing smooth indistinguishable distributions, especially when using smooth sensitivity.
 
 ## Important Future Challenges
 
