@@ -10,7 +10,7 @@ This page provides the results showing that the proposed mechanisms provide smal
 
 ・Considering the development of bounded and unbiased mechanisms and asymmetric distributions, as well as their utilization in private selection tasks and combination with [the PolyPlace distribution](https://doi.org/10.4230/LIPIcs.FORC.2025.2) (which is currently specialized for the one-dimensional case).
 
-・Improving the smooth indistinguishable concept---for example, by making it possible to change the value of $epsilon'$ for each block.
+・Improving the smooth indistinguishable concept, for example, by making it possible to change the value of $epsilon'$ for each block.
 
 ## Note
 
